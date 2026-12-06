@@ -72,3 +72,6 @@ footer{background:var(--n3);border-top:1px solid rgba(177,136,70,.3);padding:56p
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 @media(max-width:900px){.hgrid,.about,.contact,.pillars,.pillars.two,.wrap.two,.grid3,.fgrid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.card{left:10px}.photo:before{display:none}section{padding:64px 0}
 .burger{display:block}nav{position:absolute;top:78px;left:0;right:0;background:var(--n);flex-direction:column;align-items:flex-start;padding:20px 28px 28px;gap:18px;border-bottom:1px solid rgba(177,136,70,.3);display:none}nav.open{display:flex}}
+
+.pimg.sym{background:radial-gradient(circle at 70% 40%,rgba(177,136,70,.18),transparent 60%),var(--n3);position:relative}.pimg.sym:after{content:'';position:absolute;inset:0;background:url(simbolo.png) center/90px no-repeat;opacity:.55}
+.phero.sym{background:radial-gradient(circle at 85% 30%,rgba(177,136,70,.16),transparent 55%),var(--n3);overflow:hidden}.phero.sym:after{content:'';position:absolute;right:6%;top:50%;width:300px;height:300px;transform:translateY(-50%);background:url(simbolo.png) center/contain no-repeat;opacity:.12}
