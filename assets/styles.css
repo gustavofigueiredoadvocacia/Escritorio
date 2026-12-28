@@ -1,3 +1,4 @@
+@font-face{font-family:Marcellus;src:url(fonts/marcellus.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:Montserrat;src:url(fonts/montserrat-400.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:Montserrat;src:url(fonts/montserrat-600.woff2) format("woff2");font-weight:500 600;font-display:swap}
 :root{--n:#1c1d29;--n2:#232536;--n3:#14151e;--g:#b18846;--g2:#d9b574;--m:#a9a9b6}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{background:var(--n);color:#e9e7e1;font-family:Montserrat,'Helvetica Neue',Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
